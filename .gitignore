@@ -1,0 +1,18 @@
+# Ignore runtime data and logs
+data/used_codes.php
+data/limits/*.php
+data/demo_accounts.json
+logs/*.log.php*
+logs/*.log
+
+# Ignore production config (contains API keys and secrets)
+# Only config-blank.php (the template) should be committed
+config.php
+
+# OS & Environment files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.idea/
+.vscode/
